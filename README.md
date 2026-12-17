@@ -7,6 +7,7 @@ This repository holds the metadata for the [Kubernetes](https://kubernetes.io/) 
 
 | File | Purpose |
 |------|---------|
+| `project.yaml` | Canonical project metadata (name, maturity, repositories, governance links, …) |
 | `maintainers.yaml` | Maintainer and reviewer roster used for drift detection and mailing-list sync |
 | `.github/workflows/validate.yaml` | CI — validates `project.yaml` and `maintainers.yaml` on every PR |
 | `.github/workflows/update-landscape.yml` | Automatically proposes landscape updates when `project.yaml` changes |
