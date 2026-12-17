@@ -5,14 +5,15 @@
 
 name: Update Landscape
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'org.yaml'
-      - 'project.yaml'
-      # Multi-project repositories keep each project in its own directory,
-      # exactly one level deep.
-      - '*/project.yaml'
+  # Disabled until the LANDSCAPE_REPO_TOKEN secret is configured.
+  # push:
+  #   branches: [main]
+  #   paths:
+  #     - 'org.yaml'
+  #     - 'project.yaml'
+  #     # Multi-project repositories keep each project in its own directory,
+  #     # exactly one level deep.
+  #     - '*/project.yaml'
   workflow_dispatch:
 
 permissions:
